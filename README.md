@@ -46,11 +46,7 @@ NameLuX is a Python3-based tool designed for customizing the Termux interface by
 
     `cd NameLuX`
 
-5. Rename the namelux.py:
-
-   `mv nsmelux.py namelux.pyc`  
-
-6. Run the namelux.py script:
+5. Run the namelux.py script:
 
     `python3.11 namelux.pyc`
 
