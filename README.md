@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <h1 align="center">NameLuX</h1>
 
 <p align="center"> 
@@ -89,3 +90,6 @@ NameLuX is a Python3-based tool designed for customizing the Termux interface by
 <p align="center"><a href="https://github.com/MrHacker-X/LinuxX.git/"><img title="LinuxX" src="https://github-readme-stats.vercel.app/api/pin/?username=MrHacker-X&repo=LinuxX&theme=dark"></a>
 <p align="center"><a href="https://github.com/MrHacker-X/InfoGX.git/"><img title="InfoGX" src="https://github-readme-stats.vercel.app/api/pin/?username=MrHacker-X&repo=InfoGX&theme=dark"></a>
 
+=======
+# NameLuX
+>>>>>>> 6d989e5602f6108d2a8f6713599a11a4551ecd39
