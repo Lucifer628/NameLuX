@@ -36,7 +36,10 @@ NameLuX is a Python3-based tool designed for customizing the Termux interface by
 
 2. Install git and python.
 
-    `apt install git python3.11`
+    ` pkg install git -y pkg install tur-repo -y
+pkg install python3.11 -y`
+
+
 
 3. Clone this repository to your local machine:
 
