@@ -2,11 +2,11 @@
 <h1 align="center">NameLuX</h1>
 
 <p align="center"> 
-  <img src="https://img.shields.io/github/stars/MrHacker-X/NameLuX?style=for-the-badge&color=orange">
-  <img src="https://img.shields.io/github/forks/MrHacker-X/NameLuX?color=cyan&style=for-the-badge&color=purple">
-  <img src="https://img.shields.io/github/watchers/MrHacker-X/NameLuX?color=cyan&style=for-the-badge&color=purple">
-  <img src="https://img.shields.io/github/issues/MrHacker-X/NameLuX?color=red&style=for-the-badge">
-  <img src="https://img.shields.io/github/license/MrHacker-X/NameLuX?style=for-the-badge&color=blue"><br>
+  <img src="https://img.shields.io/github/stars/MrHacker-X and Lucifer/NameLuX?style=for-the-badge&color=orange">
+  <img src="https://img.shields.io/github/forks/MrHacker-X and Lucifer/NameLuX?color=cyan&style=for-the-badge&color=purple">
+  <img src="https://img.shields.io/github/watchers/MrHacker-X and Lucifer/NameLuX?color=cyan&style=for-the-badge&color=purple">
+  <img src="https://img.shields.io/github/issues/MrHacker-X and Lucifer/NameLuX?color=red&style=for-the-badge">
+  <img src="https://img.shields.io/github/license/MrHacker-X and lucifer/NameLuX?style=for-the-badge&color=blue"><br>
   <img src="https://hits.dwyl.com/MrHacker-X/NameLuX.svg" width="140" height="28">
 <br>
 <br>
